@@ -1,0 +1,20 @@
+{
+  "Index": {
+    "title": "🛡️ SentinelAI",
+    "tagline": "Real-Time AI Protection Against Phishing, Scams & Fake Websites",
+    "hero_title": "Protecting Users from AI-Powered Cyber Threats",
+    "hero_subtitle": "Advanced heuristic analysis and offline-first protection for the modern digital world.",
+    "scan_now": "Scan Now",
+    "learn_more": "How it Works"
+  },
+  "Scanner": {
+    "url_placeholder": "Enter website URL to scan...",
+    "analyze": "Analyze URL",
+    "scanning": "Scanning for threats...",
+    "safe": "Website is Safe",
+    "danger": "Phishing Attempt Detected!",
+    "warning": "Suspicious Activity Found",
+    "risk_score": "Risk Score",
+    "voice_warning": "Warning! SentinelAI has detected a possible phishing attempt."
+  }
+}
