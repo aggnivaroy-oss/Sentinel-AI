@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "🛡️ SentinelAI Shield",
+  "version": "1.0.0",
+  "description": "Real-time AI protection against phishing, scams, and fake banking sites.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "notifications",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
