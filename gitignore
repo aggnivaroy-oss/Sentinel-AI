@@ -1,0 +1,41 @@
+# ─── Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.eggs/
+dist/
+build/
+
+# ─── Virtual environments ─────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─── Secrets ──────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── Node / Frontend ──────────────────────────────────
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/build/
+frontend/.cache/
+
+# ─── IDEs ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── Logs ─────────────────────────────────────────────
+*.log
+logs/
+tmp/
+temp/
